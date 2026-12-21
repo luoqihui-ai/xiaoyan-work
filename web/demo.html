@@ -1,0 +1,44 @@
+<!doctype html>
+<html data-demo lang="zh-CN">
+<head>
+ <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>小砚 · 办公助手体验版</title>
+ <link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/login.css">
+ <script type="module" src="/demo-start.mjs"></script>
+</head>
+<body>
+<main>
+ <section class="welcome">
+  <img width="109" src="/logo.svg" alt="小砚">
+  <div class="art" aria-hidden="true">
+   <div class="orbit"></div>
+   <div class="paper back"></div>
+   <div class="paper front"><span></span><i></i><i></i><i></i><i></i></div>
+   <div class="stamp"><svg viewBox="0 0 48 48"><path d="M11 24l9 9 18-19" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+   <img class="mascot" src="/mark.svg" alt="">
+  </div>
+  <div class="tagline"><strong>你的办公助手</strong><p>起草合同、试算费用、管理待办</p></div>
+ </section>
+ <section class="panel">
+  <nav aria-label="体验账号"><a id="login" href="#login">登录</a><a id="register" href="#register">注册</a></nav>
+  <h1 id="title">登录小砚</h1>
+  <p class="hint" id="hint"></p>
+  <form autocomplete="off">
+   <label for="nickname">体验昵称</label>
+   <input id="nickname" type="text" placeholder="例如 小帆" maxlength="12" required autocomplete="off">
+   <label for="pin">体验码</label>
+   <input type="password" id="pin" inputmode="numeric" placeholder="6 位数字，仅用于体验" maxlength="6" autocomplete="off" required>
+   <div id="confirmGroup" hidden>
+    <label for="confirm">确认体验码</label>
+    <input id="confirm" type="password" inputmode="numeric" placeholder="再次输入体验码" maxlength="6" autocomplete="off">
+   </div>
+   <div id="message" role="status" aria-live="polite" hidden></div>
+   <button class="submit" id="submit" type="submit">登录</button>
+  </form>
+  <button id="guest" type="button">免注册，直接体验</button>
+  <p class="foot">体验数据仅存此浏览器，请使用模拟资料。</p>
+ </section>
+</main>
+<footer>小砚 3.0　网页版体验</footer>
+</body>
+</html>

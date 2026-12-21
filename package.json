@@ -1,0 +1,26 @@
+{
+  "name": "xiaoyan-work",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "npm run build:web",
+    "build:web": "node scripts/build-web.mjs",
+    "build:share": "node scripts/build-share.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "buffer": "6.0.3",
+    "docx": "9.5.1",
+    "exceljs": "4.4.0",
+    "idb": "8.0.4",
+    "jszip": "3.10.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "fake-indexeddb": "6.2.9"
+  },
+  "description": "小砚 3.0 网页版 · 合同起草、模板管理和本地归档"
+}

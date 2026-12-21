@@ -1,0 +1,90 @@
+.web-shell{height:100%;display:grid;grid-template-columns:clamp(230px,20vw,280px) minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.web-side{display:flex;flex-direction:column;gap:5px;border-right:1px solid var(--yf-line);padding:0 18px 12px;background:var(--yf-pane);overflow:auto}
+.web-side header,.mobile-head,.web-side footer{display:flex;justify-content:space-between;align-items:center;min-height:76px}
+.web-side header>button,.mobile-head button{min-height:36px;padding:4px}
+.web-side .new-task{background:var(--yf-accent);color:#fff;height:43px;flex:none;border-radius:11px;justify-content:center;box-shadow:var(--yf-glow);font-weight:550}
+.web-side .new-task:hover{filter:brightness(1.07)}
+.side-label{font-size:12px;color:var(--yf-faint);margin:24px 5px 4px;padding:7px 5px 0}
+.side-label.divider{margin-top:15px;border-top:1px solid var(--yf-line);padding-top:19px}
+.web-side nav{display:grid;gap:4px}
+.web-side nav button,.web-side .recent{min-height:42px;border-radius:11px;gap:12px;padding:0 12px}
+.web-side .recent{font-size:13px;color:var(--yf-sub)}
+.web-side nav button:hover,.web-side .recent:hover,.toggle-nav:hover,.web-side .switch-tone:hover,.mobile-head button:hover{background:var(--yf-hover)}
+.web-side nav button[aria-current=page]{background:var(--yf-active);color:var(--yf-blue);font-weight:600}
+.web-side nav button:not([aria-current]) svg,.toggle-nav,.switch-tone{color:var(--yf-sub)}
+.web-side footer{margin-top:auto;border-top:1px solid var(--yf-line);padding:0 4px;min-height:65px}
+.web-side footer button{gap:12px}
+.web-side footer small{display:block;font-size:12px;color:var(--yf-sub)}
+.web-side .switch-tone{padding:8px;border-radius:10px}
+.web-side .demo-signout{margin-top:auto;flex-shrink:0}
+.web-side .demo-signout+footer{margin-top:0}
+.web-side .demo-signout+footer span{max-width:125px;overflow-wrap:anywhere}
+.web-main{display:flex;flex-direction:column;min-width:0;min-height:0;overflow:hidden}
+.mobile-head,.scrim{display:none}
+.web-main>main{min-height:0;height:100%;flex:1}
+.web-main [data-phase=hero]{display:flex;flex-direction:column;overflow:hidden}
+.web-main [data-phase=hero] header{display:flex;flex:none}
+.web-scroll{flex:1;overflow:auto;display:flex;flex-direction:column}
+.web-home{margin:auto;width:min(1000px,89cqw);display:flex;flex-direction:column;flex:none;padding:clamp(6px,3vh,32px) 0 22px}
+.web-home .yf-greeting{order:-3}
+.web-home .web-tag{order:-2;display:flex;align-items:center;gap:6px;font-size:13px;margin:4px 0 10px}
+.web-input{background:var(--yf-floating);border-radius:19px;border:1px solid var(--yf-stroke);padding:14px 17px;box-shadow:0 9px 28px #3156af0d}
+.web-input:focus-within{border-color:#82acf9;box-shadow:0 0 0 3px #5287ff19,0 8px 38px #507fee14}
+.web-input textarea{width:100%;height:58px;resize:none;background:transparent;border:0;outline:none;padding:4px;font-size:15px;line-height:1.6}
+.web-input textarea::placeholder{color:var(--yf-faint)}
+.web-input>div{display:flex;gap:14px;align-items:center;color:var(--yf-sub);font-size:13px}
+.web-input button{min-height:35px}
+.web-input button:first-child{margin-right:auto}
+.web-input button:last-child{background:var(--yf-accent);color:#fff;padding:0 18px;border-radius:22px}
+.web-input button:disabled{background:var(--yf-active);color:var(--yf-sub)}
+.web-result,.web-tools section{background:var(--yf-floating);box-shadow:var(--yf-shadow);border:var(--yf-border);padding:20px 24px;border-radius:17px;line-height:1.8;margin-top:16px}
+.web-result button{color:var(--yf-blue)}
+.web-result>button:first-child{float:right;font-size:21px;width:32px;justify-content:center}
+.web-result p,.web-tools p{margin:5px 0;color:var(--yf-sub);overflow-wrap:anywhere}
+.web-note{order:4;text-align:center;color:var(--yf-faint);font-size:12px;margin:clamp(18px,4vh,44px) 0 0}
+.web-main .ct .web-privacy{color:var(--yf-sub);font-size:12.5px;margin:-12px 0 22px}
+.web-tools .back{margin-bottom:16px;color:var(--yf-blue)}
+.web-tools h1{font-size:clamp(25px,3vw,34px);margin:0}
+.web-tools h2{font-size:17px;margin:0 0 8px}
+.web-tools section,.web-tools>input{max-width:850px}
+.web-tools section button{background:var(--yf-active);color:var(--yf-blue);padding:9px 14px;margin:8px 10px 0 0;border-radius:10px;font-weight:540}
+.web-tools section button:hover{background:var(--yf-accent);color:#fff}
+.web-tools input:not([type=checkbox]){display:block;background:var(--yf-paper);border:1px solid var(--yf-stroke);padding:9px 12px;border-radius:10px;width:100%;margin:8px 0 15px}
+.web-tools>input:not([type=checkbox]){margin-top:20px}
+.web-tools .two{display:grid;grid-template-columns:1fr 1fr;gap:8px 20px}
+.web-tools .todo{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;border-top:1px solid var(--yf-line);padding-top:14px;margin-top:20px}
+@media(max-height:780px){
+ .web-home{padding-block:6px 14px}
+ .web-note{margin-top:17px}
+ .web-main .ct .web-privacy{margin:-5px 0 14px}
+}
+@media(min-width:761px){
+ .web-shell.collapsed{grid-template-columns:65px minmax(0,1fr)}
+ .collapsed .web-side{padding:0 8px}
+ .collapsed .web-side :is(.side-label,.recent,button>span,.brand-link,footer>button:first-child){display:none}
+ .collapsed .web-side :is(header,footer,nav button){justify-content:center}
+}
+@media(min-width:761px) and (max-width:960px){
+ .web-shell:not(.collapsed){grid-template-columns:185px minmax(0,1fr)}
+ .web-side{padding-inline:10px}.web-side footer button{gap:5px}
+}
+@media(max-width:760px){
+ .web-shell{grid-template-columns:minmax(0,1fr)}
+ .mobile-head{display:flex;min-height:50px;justify-content:flex-start;gap:16px;padding:0 10px;background:var(--yf-pane)}
+ .mobile-head .yf-brand img{width:78px}
+ .web-side{display:none}
+ .drawer .web-side{display:flex;position:fixed;inset:0 auto 0 0;z-index:12;width:min(280px,85vw)}
+ .drawer .scrim{display:block;position:fixed;inset:0;width:100%;background:#10214557;z-index:10}
+ .web-home{width:92cqw;margin:0 auto;padding-top:12px}
+ .web-input{padding:10px 12px}
+ .web-input>div{gap:8px;font-size:12px}
+ .web-input button:first-child span{display:none}
+ .web-input button:last-child{padding:0 14px}
+ .web-tools .two{grid-template-columns:1fr;gap:0}
+ .web-main .ct .web-privacy{margin:0 0 15px}
+ .web-main [data-phase=hero] header{min-height:46px}
+}
+@container yf-main (max-width:650px){
+ .web-input button:first-child span{display:none}
+ .web-home .yf-greeting{padding-top:2px}
+}

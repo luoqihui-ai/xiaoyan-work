@@ -1,0 +1,6 @@
+#guest{display:block;min-height:46px;margin:12px 0 0;border-radius:11px;border:1px solid #c5d8fa;background:#f3f7ff;font-size:16px}
+#guest:hover{background:#e5efff;text-decoration:none}
+h1{margin-top:23px}.foot{margin:18px 0 0}.hint,.foot{font-size:14px}
+input{font-size:16px}
+footer{font-size:13px}
+@media(max-width:760px){.panel{padding:23px}.foot{font-size:13px}}

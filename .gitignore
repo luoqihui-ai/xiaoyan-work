@@ -1,0 +1,14 @@
+node_modules/
+web/dist/
+web/share/
+*.zip
+.vercel/
+.local/
+.env
+.env.*
+*.env
+*.webloc
+*.log
+*.sqlite*
+*.db
+.DS_Store
